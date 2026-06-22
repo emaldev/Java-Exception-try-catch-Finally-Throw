@@ -15,4 +15,6 @@ public class Main {
         myAge.CheckAge(19);
     }
     
+
+    
 }
